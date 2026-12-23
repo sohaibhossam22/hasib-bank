@@ -626,7 +626,7 @@ window.DATA = {"subject": "دراسات إدارية واقتصادية باست
     var hash = (location.hash || '').replace('#', '');
     if (hash === 'ex') { renderExercises(); return; }
     if (hash === 'all') { openScope({ type: 'all' }); return; }
-    var m = /^ch([1-6])$/.exec(hash);
+    var m = /^ch([1-9])$/.exec(hash);
     if (m) { openScope({ type: 'chapter', chapter: +m[1] }); return; }
     var md = /^doc-(\w+)$/.exec(hash);
     if (md) { openScope({ type: 'doctor', id: md[1] }); return; }
